@@ -110,9 +110,9 @@
 **PublishDialog** - 内容发布对话框（复杂）
 
 - PC 端入口：`PublishDialog/index.tsx`（完整功能）
-- 移动端入口：`PublishDialog/compoents/mobile/MobilePublishContent.tsx`（精简版）
+- 移动端入口：`PublishDialog/components/mobile/MobilePublishContent.tsx`（精简版）
 - **修改时必须检查两端是否都需要更新！**
-- Twitter 发布参数位于 `PublishDialog/compoents/PlatParamsSetting/plats/TwitterParams/`，按基础设置、投票和媒体增强拆分。
+- Twitter 发布参数位于 `PublishDialog/components/PlatParamsSetting/plats/TwitterParams/`，按基础设置、投票和媒体增强拆分。
 - 详见 [PublishDialog/README.md](./PublishDialog/README.md)
 
 **twitter** - Twitter 浏览与互动 UI

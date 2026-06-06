@@ -11,7 +11,7 @@ import { useRouter } from 'next/navigation'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { PlatType } from '@/app/config/platConfig'
-import PubParmasTextarea from '@/components/PublishDialog/compoents/PubParmasTextarea'
+import PubParmasTextarea from '@/components/PublishDialog/components/PubParmasTextarea'
 import { Button } from '@/components/ui/button'
 import {
   Dialog,

@@ -6,7 +6,7 @@
 import type {
   UploadCacheItem,
   UploadTask,
-} from '@/components/PublishDialog/compoents/PublishManageUpload/usePublishManageUpload.type'
+} from '@/components/PublishDialog/components/PublishManageUpload/usePublishManageUpload.type'
 import type { PubItem } from '@/components/PublishDialog/publishDialog.type'
 
 import { useEffect } from 'react'

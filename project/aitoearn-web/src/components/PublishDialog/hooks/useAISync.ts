@@ -7,7 +7,7 @@ import type { RefObject } from 'react'
 import type {
   AIAction,
   IPublishDialogAiRef,
-} from '@/components/PublishDialog/compoents/PublishDialogAi'
+} from '@/components/PublishDialog/components/PublishDialogAi'
 import type {
   IImgFile,
   IPubParams,
@@ -16,7 +16,7 @@ import type {
 } from '@/components/PublishDialog/publishDialog.type'
 
 import { useCallback } from 'react'
-import { UploadTaskTypeEnum } from '@/components/PublishDialog/compoents/PublishManageUpload/publishManageUpload.enum'
+import { UploadTaskTypeEnum } from '@/components/PublishDialog/components/PublishManageUpload/publishManageUpload.enum'
 
 interface EnqueueUploadHandle {
   taskId: string

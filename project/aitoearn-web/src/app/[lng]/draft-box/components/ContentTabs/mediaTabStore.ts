@@ -13,91 +13,18 @@ import { apiCreateDraftFromVideoUrl } from '@/api/draftGeneration'
 import { apiBatchDeleteMaterials, apiGetMaterialList } from '@/api/material'
 import { batchDeleteMedia, getMediaList } from '@/api/media'
 import { getOssUrl } from '@/utils/oss'
+import {
+  ALL_PAGE_SIZE,
+  defaultAllState,
+  defaultTypeState,
+  materialToAllItem,
+  mediaToAllItem,
+  PAGE_SIZE,
+  sortByCreatedAtDesc,
+} from './mediaTabStore.types'
+import type { AllTabItem, AllTabState, MediaTypeState, VideoDraftCreationTask } from './mediaTabStore.types'
 
-const PAGE_SIZE = 20
-const ALL_PAGE_SIZE = 20
-
-interface MediaTypeState {
-  list: MediaItem[]
-  loading: boolean
-  total: number
-  page: number
-  hasMore: boolean
-  initialized: boolean
-}
-
-const defaultTypeState: MediaTypeState = {
-  list: [],
-  loading: false,
-  total: 0,
-  page: 1,
-  hasMore: true,
-  initialized: false,
-}
-
-/** 全部 Tab 统一数据项 */
-export interface AllTabItem {
-  source: 'draft' | 'video' | 'img'
-  id: string
-  createdAt: string
-  data: PromotionMaterial | MediaItem
-}
-
-export interface VideoDraftCreationTask {
-  mediaId: string
-  mediaTitle: string
-  groupId: string
-  videoUrl: string
-  platforms: string[]
-  startedAt: number
-}
-
-interface AllTabState {
-  mergedList: AllTabItem[]
-  loading: boolean
-  initialized: boolean
-  allExhausted: boolean
-  draftPage: number
-  draftHasMore: boolean
-  draftTotal: number
-  videoPage: number
-  videoHasMore: boolean
-  videoTotal: number
-  imgPage: number
-  imgHasMore: boolean
-  imgTotal: number
-}
-
-const defaultAllState: AllTabState = {
-  mergedList: [],
-  loading: false,
-  initialized: false,
-  allExhausted: false,
-  draftPage: 1,
-  draftHasMore: true,
-  draftTotal: 0,
-  videoPage: 1,
-  videoHasMore: true,
-  videoTotal: 0,
-  imgPage: 1,
-  imgHasMore: true,
-  imgTotal: 0,
-}
-
-/** 将草稿转换为 AllTabItem */
-function materialToAllItem(m: PromotionMaterial): AllTabItem {
-  return { source: 'draft', id: m.id, createdAt: m.createdAt || '', data: m }
-}
-
-/** 将媒体转换为 AllTabItem */
-function mediaToAllItem(m: MediaItem, source: 'video' | 'img'): AllTabItem {
-  return { source, id: m._id, createdAt: m.createdAt || '', data: m }
-}
-
-/** 按 createdAt 降序排序 */
-function sortByCreatedAtDesc(items: AllTabItem[]): AllTabItem[] {
-  return items.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
-}
+export type { AllTabItem, VideoDraftCreationTask }
 
 export const useMediaTabStore = create(
   combine(

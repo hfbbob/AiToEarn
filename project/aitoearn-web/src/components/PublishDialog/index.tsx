@@ -5,7 +5,7 @@
 
 import type { ForwardedRef } from 'react'
 import type { SocialAccount } from '@/api/types/account.type'
-import type { IPublishDialogAiRef } from '@/components/PublishDialog/compoents/PublishDialogAi'
+import type { IPublishDialogAiRef } from '@/components/PublishDialog/components/PublishDialogAi'
 
 import {
   forwardRef,
@@ -20,11 +20,11 @@ import { useShallow } from 'zustand/react/shallow'
 
 import { getChatModels } from '@/api/ai'
 import { useTransClient } from '@/app/i18n/client'
-import DesktopPublishContent from '@/components/PublishDialog/compoents/DesktopPublishContent'
-import MobilePublishContent from '@/components/PublishDialog/compoents/mobile/MobilePublishContent'
-import { PublishDialogSkeleton } from '@/components/PublishDialog/compoents/PublishDialogSkeleton'
-import { usePublishManageUpload } from '@/components/PublishDialog/compoents/PublishManageUpload/usePublishManageUpload'
-import PublishModals from '@/components/PublishDialog/compoents/PublishModals'
+import DesktopPublishContent from '@/components/PublishDialog/components/DesktopPublishContent'
+import MobilePublishContent from '@/components/PublishDialog/components/mobile/MobilePublishContent'
+import { PublishDialogSkeleton } from '@/components/PublishDialog/components/PublishDialogSkeleton'
+import { usePublishManageUpload } from '@/components/PublishDialog/components/PublishManageUpload/usePublishManageUpload'
+import PublishModals from '@/components/PublishDialog/components/PublishModals'
 import { useAISync } from '@/components/PublishDialog/hooks/useAISync'
 import { useAutoPublishOnReady } from '@/components/PublishDialog/hooks/useAutoPublishOnReady'
 import { useCloseDialog } from '@/components/PublishDialog/hooks/useCloseDialog'

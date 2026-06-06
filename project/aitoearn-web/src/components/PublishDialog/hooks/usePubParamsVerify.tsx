@@ -4,9 +4,9 @@ import { memo, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { AccountPlatInfoMap, PlatType } from '@/app/config/platConfig'
 import { PubType } from '@/app/config/publishConfig'
-import { getTwitterPublishValidationMessages } from '@/components/PublishDialog/compoents/PlatParamsSetting/plats/TwitterParams/validation'
-import { UploadTaskStatusEnum } from '@/components/PublishDialog/compoents/PublishManageUpload/publishManageUpload.enum'
-import { usePublishManageUpload } from '@/components/PublishDialog/compoents/PublishManageUpload/usePublishManageUpload'
+import { getTwitterPublishValidationMessages } from '@/components/PublishDialog/components/PlatParamsSetting/plats/TwitterParams/validation'
+import { UploadTaskStatusEnum } from '@/components/PublishDialog/components/PublishManageUpload/publishManageUpload.enum'
+import { usePublishManageUpload } from '@/components/PublishDialog/components/PublishManageUpload/usePublishManageUpload'
 import {
   isAspectRatioInRange,
   isAspectRatioMatch,

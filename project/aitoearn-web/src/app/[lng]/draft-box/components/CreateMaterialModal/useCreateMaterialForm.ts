@@ -12,8 +12,8 @@ import { useShallow } from 'zustand/react/shallow'
 import { apiCreateMaterial, apiUpdateMaterial } from '@/api/material'
 import { TaskPlatInfoArr } from '@/app/config/platConfig'
 import { PubType } from '@/app/config/publishConfig'
-import { UploadTaskStatusEnum } from '@/components/PublishDialog/compoents/PublishManageUpload/publishManageUpload.enum'
-import { usePublishManageUpload } from '@/components/PublishDialog/compoents/PublishManageUpload/usePublishManageUpload'
+import { UploadTaskStatusEnum } from '@/components/PublishDialog/components/PublishManageUpload/publishManageUpload.enum'
+import { usePublishManageUpload } from '@/components/PublishDialog/components/PublishManageUpload/usePublishManageUpload'
 import { toast } from '@/lib/toast'
 
 export interface FormParams {
